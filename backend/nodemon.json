@@ -1,0 +1,8 @@
+{
+    "env":{
+        "DB_USER":"sougata_mern",
+        "DB_PASSWORD":"mern_123",
+        "DB_NAME":"mern",
+        "JWT_KEY":"supersecret_dont_share"
+    }
+}
